@@ -1,0 +1,5 @@
+{
+  "name": "U Test",
+  "description": "Plataforma U Test para la creación, gestión y realización de cuestionarios interactivos de forma local, con soporte para carpetas, edición inteligente y modo oscuro.",
+  "requestFramePermissions": []
+}
